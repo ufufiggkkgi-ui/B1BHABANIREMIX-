@@ -1,0 +1,6 @@
+{
+  "name": "B1 DJ Pro Studio",
+  "description": "Browser-based DJ auto-mix console with real-time bass boost EQ, automated DJ voice tag drops, waveform metering, and live humming pads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
